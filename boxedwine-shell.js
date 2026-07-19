@@ -18,7 +18,7 @@
         Config.urlParams = "";
         Config.storageMode = STORAGE_INDEXED_DB;
         Config.persist_d_drive = true;
-        Config.showUploadDownload = false;
+        Config.showUploadDownload = true;
         Config.WorkingDir = "";
         Config.loadDesktop = false;
         Config.appSubfolder = "";
